@@ -828,6 +828,16 @@ export default function App() {
       <header className="h-14 px-3 lg:px-5 bg-white border-b border-slate-200 flex items-center justify-between gap-2 sm:gap-4 shrink-0 z-30 relative">
         {/* Start: Title + Compact Patient Summary */}
         <div className="flex items-center gap-3 min-w-0">
+          <div className="flex flex-col items-center justify-center gap-0.5 shrink-0" aria-label="جامعة الزيتونة الأردنية">
+            <img
+              src="https://www.zuj.edu.jo/HANDS/img/HANDS/ZUJ.png"
+              alt="شعار جامعة الزيتونة الأردنية"
+              className="w-8 h-8 object-contain"
+            />
+            <span className="text-[8px] leading-none font-semibold text-slate-600 whitespace-nowrap">
+              جامعة الزيتونة الأردنية
+            </span>
+          </div>
           <div className="text-sm font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 font-display">
             {t.appTitle}
           </div>
