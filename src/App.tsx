@@ -890,32 +890,6 @@ export default function App() {
 
         {/* End: Language Toggle + Sound Library + Chart CTA */}
         <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-          <div
-            className="flex items-center bg-slate-100 rounded-lg p-0.5 border border-slate-200/80"
-            role="group"
-            aria-label="Language switcher"
-          >
-            <Languages className="w-3.5 h-3.5 text-slate-500 mx-1 hidden sm:block" aria-hidden="true" />
-            <button
-              type="button"
-              onClick={() => setLang('en')}
-              className={`px-2 py-1 text-xs font-semibold rounded-md transition-colors cursor-pointer ${
-                lang === 'en' ? 'bg-sky-700 text-white' : 'text-slate-700 hover:text-slate-900'
-              }`}
-            >
-              English
-            </button>
-            <button
-              type="button"
-              onClick={() => setLang('ar')}
-              className={`px-2 py-1 text-xs font-semibold rounded-md transition-colors cursor-pointer ${
-                lang === 'ar' ? 'bg-sky-700 text-white' : 'text-slate-700 hover:text-slate-900'
-              }`}
-            >
-              العربية
-            </button>
-          </div>
-
           <button
             type="button"
             onClick={() => setSoundLibraryOpen(true)}
@@ -978,6 +952,15 @@ export default function App() {
           </div>
         )}
       </header>
+
+      {/* Language switcher: a slim row just below the main header */}
+      <div className="h-9 px-3 bg-white border-b border-slate-200 flex items-center justify-end shrink-0 relative z-20">
+        <div className="flex items-center bg-slate-100 rounded-lg p-0.5 border border-slate-200/80" role="group" aria-label="Language switcher">
+          <Languages className="w-3.5 h-3.5 text-slate-500 mx-1" aria-hidden="true" />
+          <button type="button" onClick={() => setLang("en")} className={"px-2 py-1 text-xs font-semibold rounded-md transition-colors cursor-pointer " + (lang === "en" ? "bg-sky-700 text-white" : "text-slate-700 hover:text-slate-900")}>English</button>
+          <button type="button" onClick={() => setLang("ar")} className={"px-2 py-1 text-xs font-semibold rounded-md transition-colors cursor-pointer " + (lang === "ar" ? "bg-sky-700 text-white" : "text-slate-700 hover:text-slate-900")}>العربية</button>
+        </div>
+      </div>
 
       {/* Compact Patient + Supervising Nurse ID Strip on smaller screens (< lg) so it stays beside patient info without overlapping the 3D patient */}
       <div className="lg:hidden bg-white border-b border-slate-200 px-3 py-1.5 flex items-center justify-between gap-2 shrink-0">
