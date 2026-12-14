@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/abdominal-examination-game1/',
     plugins: [
       react(),
       tailwindcss(),

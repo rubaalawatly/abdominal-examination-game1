@@ -39,7 +39,7 @@ export const MEDICAL_SOUND_CATALOG: Record<SoundSampleId, SoundCatalogEntry> = {
     category: 'bowel',
     sourceType: 'authentic',
     isAvailable: true,
-    audioUrl: '/audio/bowel_normal.mp3',
+    audioUrl: `${import.meta.env.BASE_URL}audio/bowel_normal.mp3`,
     sourceAttribution: 'Wikimedia Commons (File:Borborigmos.wav)',
     sourceLicense: 'CC BY-SA 4.0',
   },
@@ -48,7 +48,7 @@ export const MEDICAL_SOUND_CATALOG: Record<SoundSampleId, SoundCatalogEntry> = {
     category: 'bowel',
     sourceType: 'authentic',
     isAvailable: true,
-    audioUrl: '/audio/bowel_hyperactive.mp3',
+    audioUrl: `${import.meta.env.BASE_URL}audio/bowel_hyperactive.mp3`,
     sourceAttribution: 'James Heilman, MD — Wikimedia Commons (SBOOgg)',
     sourceLicense: 'CC BY-SA 3.0',
   },
@@ -57,7 +57,7 @@ export const MEDICAL_SOUND_CATALOG: Record<SoundSampleId, SoundCatalogEntry> = {
     category: 'bowel',
     sourceType: 'simulated',
     isAvailable: true,
-    audioUrl: '/audio/bowel_hypoactive.mp3',
+    audioUrl: `${import.meta.env.BASE_URL}audio/bowel_hypoactive.mp3`,
     sourceAttribution: 'Simulated educational acoustic model (not an authentic clinical recording)',
   },
   bowel_absent: {
@@ -65,7 +65,7 @@ export const MEDICAL_SOUND_CATALOG: Record<SoundSampleId, SoundCatalogEntry> = {
     category: 'bowel',
     sourceType: 'simulated',
     isAvailable: true,
-    audioUrl: '/audio/bowel_absent.mp3',
+    audioUrl: `${import.meta.env.BASE_URL}audio/bowel_absent.mp3`,
     sourceAttribution: 'Simulated stethoscope skin-contact silence model (not an authentic clinical recording)',
   },
   vasc_aortic: {
@@ -73,7 +73,7 @@ export const MEDICAL_SOUND_CATALOG: Record<SoundSampleId, SoundCatalogEntry> = {
     category: 'vascular',
     sourceType: 'simulated',
     isAvailable: true,
-    audioUrl: '/audio/vasc_aortic.mp3',
+    audioUrl: `${import.meta.env.BASE_URL}audio/vasc_aortic.mp3`,
     sourceAttribution: 'Simulated educational acoustic model (not an authentic clinical recording)',
   },
   vasc_renal: {
@@ -81,7 +81,7 @@ export const MEDICAL_SOUND_CATALOG: Record<SoundSampleId, SoundCatalogEntry> = {
     category: 'vascular',
     sourceType: 'simulated',
     isAvailable: true,
-    audioUrl: '/audio/vasc_renal.mp3',
+    audioUrl: `${import.meta.env.BASE_URL}audio/vasc_renal.mp3`,
     sourceAttribution: 'Simulated educational acoustic model (not an authentic clinical recording)',
   },
   vasc_iliac: {
@@ -89,7 +89,7 @@ export const MEDICAL_SOUND_CATALOG: Record<SoundSampleId, SoundCatalogEntry> = {
     category: 'vascular',
     sourceType: 'simulated',
     isAvailable: true,
-    audioUrl: '/audio/vasc_iliac.mp3',
+    audioUrl: `${import.meta.env.BASE_URL}audio/vasc_iliac.mp3`,
     sourceAttribution: 'Simulated educational acoustic model (not an authentic clinical recording)',
   },
   vasc_femoral: {
@@ -97,7 +97,7 @@ export const MEDICAL_SOUND_CATALOG: Record<SoundSampleId, SoundCatalogEntry> = {
     category: 'vascular',
     sourceType: 'simulated',
     isAvailable: true,
-    audioUrl: '/audio/vasc_femoral.mp3',
+    audioUrl: `${import.meta.env.BASE_URL}audio/vasc_femoral.mp3`,
     sourceAttribution: 'Simulated educational acoustic model (not an authentic clinical recording)',
   },
   vasc_reference_arterial: {
@@ -105,7 +105,7 @@ export const MEDICAL_SOUND_CATALOG: Record<SoundSampleId, SoundCatalogEntry> = {
     category: 'vascular',
     sourceType: 'authentic',
     isAvailable: true,
-    audioUrl: '/audio/vasc_arterial_bruit_ref.mp3',
+    audioUrl: `${import.meta.env.BASE_URL}audio/vasc_arterial_bruit_ref.mp3`,
     sourceAttribution: 'James Heilman, MD — Wikimedia Commons (Carotid Stenosis Bruit)',
     sourceLicense: 'CC BY-SA 3.0',
   },
@@ -114,7 +114,7 @@ export const MEDICAL_SOUND_CATALOG: Record<SoundSampleId, SoundCatalogEntry> = {
     category: 'percussion',
     sourceType: 'simulated',
     isAvailable: true,
-    audioUrl: '/audio/perc_tympany.mp3',
+    audioUrl: `${import.meta.env.BASE_URL}audio/perc_tympany.mp3`,
     sourceAttribution: 'Simulated pleximeter percussion model (not an authentic clinical recording)',
   },
   perc_dullness: {
@@ -122,7 +122,7 @@ export const MEDICAL_SOUND_CATALOG: Record<SoundSampleId, SoundCatalogEntry> = {
     category: 'percussion',
     sourceType: 'simulated',
     isAvailable: true,
-    audioUrl: '/audio/perc_dullness.mp3',
+    audioUrl: `${import.meta.env.BASE_URL}audio/perc_dullness.mp3`,
     sourceAttribution: 'Simulated pleximeter percussion model (not an authentic clinical recording)',
   },
   perc_hyperresonance: {
@@ -130,7 +130,7 @@ export const MEDICAL_SOUND_CATALOG: Record<SoundSampleId, SoundCatalogEntry> = {
     category: 'percussion',
     sourceType: 'simulated',
     isAvailable: true,
-    audioUrl: '/audio/perc_hyperresonance.mp3',
+    audioUrl: `${import.meta.env.BASE_URL}audio/perc_hyperresonance.mp3`,
     sourceAttribution: 'Simulated pleximeter percussion model (not an authentic clinical recording)',
   },
   perc_stomach: {
@@ -138,7 +138,7 @@ export const MEDICAL_SOUND_CATALOG: Record<SoundSampleId, SoundCatalogEntry> = {
     category: 'percussion_area',
     sourceType: 'simulated',
     isAvailable: true,
-    audioUrl: '/audio/perc_stomach.mp3',
+    audioUrl: `${import.meta.env.BASE_URL}audio/perc_stomach.mp3`,
     sourceAttribution: 'Simulated gastric bubble percussion model (not an authentic clinical recording)',
   },
   perc_intestines: {
@@ -146,7 +146,7 @@ export const MEDICAL_SOUND_CATALOG: Record<SoundSampleId, SoundCatalogEntry> = {
     category: 'percussion_area',
     sourceType: 'simulated',
     isAvailable: true,
-    audioUrl: '/audio/perc_intestines.mp3',
+    audioUrl: `${import.meta.env.BASE_URL}audio/perc_intestines.mp3`,
     sourceAttribution: 'Simulated bowel loop percussion model (not an authentic clinical recording)',
   },
   perc_liver: {
@@ -154,7 +154,7 @@ export const MEDICAL_SOUND_CATALOG: Record<SoundSampleId, SoundCatalogEntry> = {
     category: 'percussion_area',
     sourceType: 'simulated',
     isAvailable: true,
-    audioUrl: '/audio/perc_liver.mp3',
+    audioUrl: `${import.meta.env.BASE_URL}audio/perc_liver.mp3`,
     sourceAttribution: 'Simulated hepatic border percussion model (not an authentic clinical recording)',
   },
   perc_spleen: {
@@ -162,7 +162,7 @@ export const MEDICAL_SOUND_CATALOG: Record<SoundSampleId, SoundCatalogEntry> = {
     category: 'percussion_area',
     sourceType: 'simulated',
     isAvailable: true,
-    audioUrl: '/audio/perc_spleen.mp3',
+    audioUrl: `${import.meta.env.BASE_URL}audio/perc_spleen.mp3`,
     sourceAttribution: 'Simulated splenic area percussion model (not an authentic clinical recording)',
   },
 };
